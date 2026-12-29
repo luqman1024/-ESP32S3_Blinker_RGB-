@@ -1,0 +1,19 @@
+# 在此项目里忽略的文件
+
+# 私有凭据（WiFi 密码、Blinker 密钥）
+secrets.h
+
+# Arduino / arduino-cli 编译产物
+build/
+*.bin
+*.elf
+*.map
+*.hex
+
+# 编辑器配置
+.vscode/
+.idea/
+
+# 系统文件
+Thumbs.db
+desktop.ini
